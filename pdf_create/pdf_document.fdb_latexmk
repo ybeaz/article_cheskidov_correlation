@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1769145516.0209 "/Users/admin/Dev/article_cheskidov_correlation/pdf_create/pdf_document.tex" "pdf_document.pdf" "pdf_document" 1769145516.22316 0
-  "/Users/admin/Dev/article_cheskidov_correlation/pdf_create/pdf_document.tex" 1769145515.83227 740 10efc9d521ca252139f3ce18efb0bb75 ""
+["pdflatex"] 1777067719.32353 "/Users/admin/Dev/article_cheskidov_correlation/pdf_create/pdf_document.tex" "pdf_document.pdf" "pdf_document" 1777067719.97628 0
+  "/Users/admin/Dev/article_cheskidov_correlation/pdf_create/pdf_document.tex" 1777067718.45738 856 ab0881a332a37139690aa78266fe6f3a ""
   "/usr/local/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty" 1734129479 7984 7dbb9280f03c0a315425f1b4f35d43ee ""
   "/usr/local/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty" 1572645307 1057 525c2192b5febbd8c1f662c9468335bb ""
@@ -31,10 +31,12 @@
   "/usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf" 1739380943 42148 61becc7c670cd061bb319c643c27fdd4 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1761875932 3345739 9d0e165e2cd1d1eda75b2520e36b7b97 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
-  "pdf_document.aux" 1769145516.20809 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
-  "pdf_document.tex" 1769145515.83227 740 10efc9d521ca252139f3ce18efb0bb75 ""
-  "photo_2026-01-22 21.15.55.jpeg" 1769145350.64951 177979 8e954b311650d17947c318f51356a5f0 ""
-  "photo_2026-01-22 21.15.59.jpeg" 1769145351.06115 169900 6c7c8b18220e57b8f772b24121fd7bdb ""
+  "1.png" 1777066569.40362 2487262 f4e76b76731722c1b9fbc15f0b5f747e ""
+  "2.png" 1777066652.56514 3118381 8f0214a87e53afe170bb3c0901a8304a ""
+  "3.png" 1777046319.22504 2290273 9c52a36b8dd4dd5e8f52295075ee2505 ""
+  "4.png" 1777066635.68938 3257926 d724f6153791b70ab47bad676f63352d ""
+  "pdf_document.aux" 1777067719.956 32 2d1df76398b3c48c6419a45a7331db2d "pdflatex"
+  "pdf_document.tex" 1777067718.45738 856 ab0881a332a37139690aa78266fe6f3a ""
   (generated)
   "pdf_document.aux"
   "pdf_document.log"

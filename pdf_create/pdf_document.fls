@@ -67,15 +67,25 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.st
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-INPUT ./photo_2026-01-22 21.15.55.jpeg
-INPUT ./photo_2026-01-22 21.15.55.jpeg
-INPUT ./photo_2026-01-22 21.15.55.jpeg
-INPUT ./photo_2026-01-22 21.15.55.jpeg
+INPUT ./1.png
+INPUT ./1.png
+INPUT ./1.png
+INPUT ./1.png
 OUTPUT pdf_document.pdf
-INPUT ./photo_2026-01-22 21.15.55.jpeg
-INPUT ./photo_2026-01-22 21.15.59.jpeg
-INPUT ./photo_2026-01-22 21.15.59.jpeg
-INPUT ./photo_2026-01-22 21.15.59.jpeg
-INPUT ./photo_2026-01-22 21.15.59.jpeg
-INPUT ./photo_2026-01-22 21.15.59.jpeg
+INPUT ./1.png
+INPUT ./2.png
+INPUT ./2.png
+INPUT ./2.png
+INPUT ./2.png
+INPUT ./2.png
+INPUT ./3.png
+INPUT ./3.png
+INPUT ./3.png
+INPUT ./3.png
+INPUT ./3.png
+INPUT ./4.png
+INPUT ./4.png
+INPUT ./4.png
+INPUT ./4.png
+INPUT ./4.png
 INPUT pdf_document.aux
